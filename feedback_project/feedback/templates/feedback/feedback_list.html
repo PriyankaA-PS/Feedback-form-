@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Feedback</title>
+</head>
+<body>
+
+<h2>All Feedback</h2>
+
+{% for feedback in object_list %}
+    <div style="margin-bottom: 20px;">
+        <strong>Name:</strong> {{ feedback.name }} <br>
+        <strong>Email:</strong> {{ feedback.email }} <br>
+        <strong>Message:</strong> {{ feedback.message }} <br>
+        <strong>Date:</strong> {{ feedback.created_at }} <br>
+        <hr>
+    </div>
+{% empty %}
+    <p>No feedback available.</p>
+{% endfor %}
+
+</body>
+</html>
